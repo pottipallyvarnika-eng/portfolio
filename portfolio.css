@@ -1,0 +1,86 @@
+body{
+    background-color: #e7fafc; padding: 20px;
+}
+h1{
+    text-align: center;font-size: 50px; transition: all 0.5s ease;
+}
+h1 :hover{
+    text-decoration: underline; color: red;
+    transform: scale(20px);
+}
+p{
+    text-align: center;font-size: 30px;
+}
+nav{
+    text-align: center;
+} nav a{
+    padding: 5px;font-weight: bold;
+    border-radius: 10px; text-decoration: none;
+    margin-left: 10px;color: blueviolet;
+}
+nav a:hover{
+    background-color: red;color: white;
+}
+section{
+    background-color: white;width: 800px;
+    margin: 30px auto; border-radius: 10px;
+    padding: 20px auto; box-shadow: 0 5px 13px black;
+}
+hr{
+    margin: 30px auto;width: 800px;border: 2px solid red;
+} 
+figure{
+    text-align: center;
+}
+figure img{
+    border-radius: 50%; border: 3px solid blue;
+    box-shadow: 10px;
+}
+figure img:hover{
+    box-shadow: black;color: white;
+}
+figcaption{
+    font-size: 30px;
+}
+section ul{
+    text-align: center;
+}
+section h2{
+    border-bottom: 2px solid blue; padding-bottom: 20px;
+}
+article{
+    background-color: #e7fafc; padding: 20px;
+    margin: 20px; border-left: 4px solid darkblue;border-radius: 10px; transition: all 0.5s ease;
+}
+h3{
+    font-size: 35px;
+}
+summary{
+    font-size: 20px;
+}
+li{
+    background-color:#e7fafc; margin-bottom: 10px ;
+    padding: 10px; font-size: 25px; text-align: left;
+}
+ul,ol{
+    list-style-type: none;
+}
+form{
+    text-align: center;
+}
+input,textarea{
+    width: 100%; margin: 10px;
+}
+button{
+    background-color: white; padding: 10px;
+    margin-left: 15px; border-radius: 7px;
+}
+button:hover{
+    background-color: blue;color: white;
+}
+a{
+    text-decoration: none;
+}
+article :hover{
+    transform: translateY(10px);
+}
